@@ -2,3 +2,6 @@ Name = AK47
 age = 21
 country = india 
 amanaanan 
+
+name = manmeet
+
